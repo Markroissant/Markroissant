@@ -1,6 +1,12 @@
-# Markroissant
+<p align="center">
+  <img src="assets/logo.png" alt="Markroissant logo: a letter i inside a letter A" width="140">
+</p>
 
-Automation and AI Agent Engineer building local CLI orchestration, browser automation benchmarks, and GPU-accelerated media pipelines on Windows.
+<h1 align="center">Markroissant</h1>
+
+<p align="center">Automation and AI Agent Engineer</p>
+
+I build command-line agent workflows, browser automation benchmarks, and GPU-accelerated media pipelines on Windows. I publish what I measure, including the runs that failed.
 
 ## Focus areas
 
@@ -8,18 +14,29 @@ Automation and AI Agent Engineer building local CLI orchestration, browser autom
 - Headless and extension-based browser tooling for AI agents
 - Hardware-accelerated video rendering with Remotion, WebCodecs, and FFmpeg
 
-## Tools used
+## Projects
 
-- **Languages and shells:** Python, TypeScript / Node.js, PowerShell, Rust
-- **Browser automation:** Playwright, `agent-browser`, `playwriter`, Chrome DevTools Protocol
-- **Rendering and docs:** Remotion, WebCodecs, FFmpeg, `vhs`, `freeze`, `mermaid-cli`
-- **Agent and security tooling:** Claude Code, MCP, `rtk`, `context-mode`, `gitleaks`
+| Repository | What it is |
+|---|---|
+| [agent-browser-bench](https://github.com/Markroissant/agent-browser-bench) | Benchmark of browser tools for AI agents: latency, output size, peak RAM, and pass rate, with raw result files included |
+| [til](https://github.com/Markroissant/til) | Short technical notes on GPU rendering, browser agents, and coding-agent context |
+| [devlog](https://github.com/Markroissant/devlog) | Weekly engineering logs: tooling, benchmarks, and releases |
 
-## In progress
+### Selected notes
 
-- `agent-browser-bench` (in progress): reproducible benchmark suite measuring runtime, output byte size, and task pass rate across MCP browser tools.
+- [Remotion WebCodecs encoding on AMD GPUs](https://github.com/Markroissant/til/blob/main/rendering/remotion-webcodecs-amd.md)
+- [MCP and CLI browser benchmarks](https://github.com/Markroissant/til/blob/main/browser-agents/mcp-browser-benchmarks.md)
+- [Cutting CLI token overhead in coding agents](https://github.com/Markroissant/til/blob/main/agent-context/cli-token-overhead.md)
 
-## Writing and notes
+## Stack
 
-- [til](https://github.com/Markroissant/til) - short technical notes with measured test numbers and known limitations
-- [devlog](https://github.com/Markroissant/devlog) - weekly engineering logs and release plans
+| Area | Tools |
+|---|---|
+| Languages and shells | Python, TypeScript / Node.js, PowerShell, Rust |
+| Browser automation | Playwright, `agent-browser`, `playwriter`, Chrome DevTools Protocol |
+| Rendering and docs | Remotion, WebCodecs, FFmpeg, `vhs`, `freeze`, `mermaid-cli` |
+| Agents and security | Claude Code, MCP, `rtk`, `context-mode`, `gitleaks` |
+
+## Contact
+
+Questions about a project are welcome as an issue in its repository. For anything else, [open an issue here](https://github.com/Markroissant/Markroissant/issues).
